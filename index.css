@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+.m{
+  font-size: xx-small;
+}
+
+#im:hover{
+   background-color: rgb(88, 3, 3);
+}
+
+.front{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(186, 184, 186);
+  margin-bottom: 20px;
+}
+
+.ll{
+  background: linear-gradient(blue,rgb(255, 0, 17),rgb(90, 1, 255));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#b{
+  font-size: 8px;
+}
+
+#r{
+  margin-bottom: px;
+}
+
+#hh{
+  font-size: 7px;
+}
